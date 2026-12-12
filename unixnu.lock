@@ -11,8 +11,8 @@ commit = "feaa135df4763e3c19a155402e6b17b124a12e13"
 commit = "cfb93724a06ff86ff5ba971413368a7809ee42a5"
 
 [pin."UniXNU"]
-git = "https://github.com/UniXNU/UniXNU.git"
-commit = "d830d23b0d19c9322d906c21afeca1d6c54aeffe"
+git = "https://github.com/XingqiOvO/UniXNU.git"
+commit = "40f76cf41a393aead466ed614550aa44e94e7db3"
 role = "core: CLI, firmware/payload/bootimg/devicetree drivers, UniXNUPkg, profiles (macos-27.3-26C5035r)"
 
 [pin."UniXNU-sm8750-common"]
